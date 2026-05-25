@@ -1,0 +1,15 @@
+[package]
+name = "texttools-trim"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "texttools-trim"
+path = "src/main.rs"
